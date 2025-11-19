@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "ctime": "cpp"
+    },
+    "cmake.sourceDirectory": "/Users/aidana/Desktop/batttt/matplotlib-cpp"
+}
